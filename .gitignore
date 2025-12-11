@@ -1,0 +1,17 @@
+# Node
+node_modules
+
+# Build
+main.js
+*.js.map
+
+# IDE
+.vscode
+.idea
+
+# macOS
+.DS_Store
+
+# npm
+package-lock.json
+yarn.lock

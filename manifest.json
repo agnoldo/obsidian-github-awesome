@@ -1,0 +1,10 @@
+{
+	"id": "github-awesome-sync",
+	"name": "GitHub Awesome Sync",
+	"version": "1.0.1",
+	"minAppVersion": "0.15.0",
+	"description": "Download and sync GitHub Awesome repositories' READMEs to your Obsidian vault",
+	"author": "Arnaldo Gomes (agnoldo@gmail.com)",
+	"authorUrl": "https://github.com/agnoldo",
+	"isDesktopOnly": false
+}
